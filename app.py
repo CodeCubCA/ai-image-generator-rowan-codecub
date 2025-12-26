@@ -225,7 +225,7 @@ if st.session_state.generated_image:
     # Display the image
     st.image(
         st.session_state.generated_image,
-        use_container_width=True
+        use_column_width=True
     )
 
     # Download button
